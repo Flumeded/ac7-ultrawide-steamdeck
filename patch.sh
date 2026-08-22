@@ -1,14 +1,26 @@
 #!/bin/bash
 set -euo pipefail
 
+# Paths
+#########################################
+STEAM_PATH="${HOME}/.local/share/Steam/"
+#########################################
+
 # 3D Migoto URL
 MIGOTO_URL="https://github.com/bo3b/3Dmigoto/releases/download/1.3.16/3Dmigoto-1.3.16.zip"
+
 # Installation dir
-AC_DIR="/home/deck/.local/share/Steam/steamapps/common/ACE COMBAT 7/"
+AC_DIR="${STEAM_PATH}steamapps/common/ACE COMBAT 7/"
+
+printf '\n\n\n\n'
+printf '%s\n' "Z:${AC_DIR//\//\\}Ace7Game.exe"
+printf '\n\n\n\n\n'
+
 # Scripts directory
 SCRIPT_DIR="$(dirname "$(realpath "$0")")"
+
 # Proton prefix location for AC7 (used to map an extra drive letter)
-PFX_DIR="/home/deck/.local/share/Steam/steamapps/compatdata/502500/pfx"
+PFX_DIR="${STEAM_PATH}steamapps/compatdata/502500/pfx"
 DOSDEV_DIR="${PFX_DIR}/dosdevices"
 
 # Cleanup to run on exit (success or failure)

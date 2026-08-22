@@ -20,8 +20,18 @@ Clone the repository, navigate into the folder, make the script executable, and 
 git clone https://github.com/Flumeded/ac7-ultrawide-steamdeck
 cd ac7-ultrawide-steamdeck
 chmod +x patch.sh
+```
+If your Steam folder isn't on the default directory `~/.local/share/Steam`, change `$STEAM_PATH` value in line 6 in `patch.sh` and `cleanup.sh`.
+
+Execute the script:
+```bash
 ./patch.sh
 ```
+When it was executed, it will show you the correct wine path for the `Ace7Game.exe` file. Mine for exemple:
+![Wine path for Ace7Game.exe file](.img/path.png)
+
+Just copy that path and, when Steamless window open, paste it on the first input field and then press `Unpack file` button, just like that:
+![Steamless application window](.img/steamless.png)
 
 Follow the instructions displayed in the console.
 
@@ -30,6 +40,12 @@ In Steam:
 - Compatibility → Force the use of a specific Steam Play compatibility tool
 - Select Proton 8.0-5
 - Start the game 💫
+- It will appear not to have changed at all, but it did. Just start any gameplay mode and you will see.
+- Enjoy!
+
+
+Note:
+- On my machine, Proton 8.0-5 doesn't work. I used with 9.0-4 instead and worked perfectly.
 
 ## What It Does
 
