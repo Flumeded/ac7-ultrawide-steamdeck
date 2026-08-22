@@ -2,8 +2,14 @@
 set -euo pipefail
 
 # Paths
-AC_DIR="/home/deck/.local/share/Steam/steamapps/common/ACE COMBAT 7/"
-PFX_DIR="/home/deck/.local/share/Steam/steamapps/compatdata/502500/pfx"
+#########################################
+STEAM_PATH="${HOME}/.local/share/Steam/"
+#########################################
+
+AC_DIR="${STEAM_PATH}steamapps/common/ACE COMBAT 7/"
+PFX_DIR="${STEAM_PATH}steamapps/compatdata/502500/pfx"
+
+
 DOSDEV_DIR="${PFX_DIR}/dosdevices"
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_BASENAME="${REPO_DIR##*/}"
